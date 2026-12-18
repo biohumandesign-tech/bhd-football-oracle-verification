@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "BHD Football Oracle: open verification kit"
+type: dataset
+authors:
+  - family-names: "Feijoca"
+    given-names: "Mário Luís Borges"
+    orcid: "https://orcid.org/0009-0007-8234-0488"
+    affiliation: "Independent Researcher (self-funded)"
+doi: 10.5281/zenodo.25161263
+repository-code: "https://github.com/biohumandesign-tech/bhd-football-oracle-verification"
+url: "https://biohumandesign.com/en/oracle-beat-the-betting-market/"
+license: CC-BY-4.0
+keywords:
+  - pre-registration
+  - open science
+  - forecasting
+  - football
+  - OpenTimestamps
