@@ -30,7 +30,7 @@ python3 scripts/check_prediction_time.py  # every entry recorded before kick-off
 python3 scripts/evaluate.py               # hits, expected hits, exact p, paired control
 ```
 
-On the sealed export of 2026-11-24 the evaluation gives 301 eligible games and 132 hits (43.9%), where the closing odds implied 38.7%. This matches the state written in the declaration of that day. Before the fixed target of **1,600 eligible games** these figures are tracking only. No conclusion is drawn before then, and a second confirmation trial is planned if the criterion is met.
+The CSV in this repository is the sealed export of **2026-11-24**. On it the evaluation gives 301 eligible games and 132 hits (43.9%), where the closing odds implied 38.7%, which matches the state written in the declaration of that day. It is an earlier snapshot: on 2026-12-17 the first series stood at **634 of the 1,600 eligible games** (live figures in the article linked below), and newer exports will be added here as they are sealed. Before the fixed target of **1,600 eligible games** all these figures are tracking only. No conclusion is drawn before then, and a second confirmation trial is planned if the criterion is met.
 
 The scripts accept another CSV with the same columns: `python3 scripts/evaluate.py path/to/export.csv`.
 
