@@ -1,0 +1,19 @@
+name: verify
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 5 * * 1"
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/verify_hashes.py
+      - run: python3 scripts/verify_ots_digest.py
+      - run: python3 scripts/validate_csv.py
+      - run: python3 scripts/check_prediction_time.py
+      - run: python3 scripts/evaluate.py
